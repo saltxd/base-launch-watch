@@ -6,13 +6,11 @@
 
 New Clanker v4 launches on Base from the last 24 hours whose launch wallet sent out 90% or more of the tokens it received in the launch transaction within one hour (1,800 blocks) of launch. Newest first.
 
-Generated 2026-11-29 13:18 UTC at block 63839795.
+Generated 2026-11-29 22:39 UTC at block 64008074.
 
-| Token | Token address | Launch time (UTC) | Launch wallet | Tokens received | Minutes until 90% was gone | Basescan |
-| --- | --- | --- | --- | ---: | ---: | --- |
-| ABR | `0x03ef13163920f568193a02226a68149f393033d0` | 2026-11-29 12:12 | `0x4f2c49c54cf28549a222188fc9c5456092035fd7` | 99,999,999,998.54 | 24.0 | [token](https://basescan.org/token/0x03ef13163920f568193a02226a68149f393033d0), [launch tx](https://basescan.org/tx/0x23074765fa6f3ec7f360d0df7ecb808db14b412d23ef7e3a971262c0e72211d7) |
+_No launches in the checked window matched the rule._
 
-Launches flagged in the last 24 hours: 1. Latest scan: launches checked: 24. Launches with a dev buy: 1. Launches flagged: 1.
+Launches flagged in the last 24 hours: 0. Latest scan: launches checked: 2. Launches with a dev buy: 2. Launches flagged: 0.
 
 ## Launch wallets flagged more than once (last 7 days)
 
@@ -22,7 +20,7 @@ Based on the saved scan history, which covers about 48.0 of the last 168 hours. 
 
 ## Coverage
 
-- Requested window: last 24 hours, blocks 63796596 to 63839795.
+- Requested window: last 24 hours, blocks 63964875 to 64008074.
 - This report merges 1 scan(s) that read logs in this window. Flagged launches are kept in `history/flagged.jsonl` (one line per token) and each scan's block range in `history/scans.jsonl`.
 - Full window covered by the merged scans.
 - Latest scan: full window served (base-rpc.publicnode.com).
