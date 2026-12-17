@@ -6,21 +6,24 @@
 
 New Clanker v4 launches on Base from the last 24 hours whose launch wallet sent out 90% or more of the tokens it received in the launch transaction within one hour (1,800 blocks) of launch. Newest first.
 
-Generated 2026-12-16 23:01 UTC at block 71358626.
+Generated 2026-12-17 05:45 UTC at block 71479803.
 
-_No launches in the checked window matched the rule._
+| Token | Token address | Launch time (UTC) | Launch wallet | Tokens received | Minutes until 90% was gone | Basescan |
+| --- | --- | --- | --- | ---: | ---: | --- |
+| USFF | `0x7d7f2021762800014ad130cd9411f505f776d2cf` | 2026-12-17 04:34 | `0x4bb829ff04a1bc78bc5ce1014d2914b2ce94fa8e` | 11,449,843,454.74 | 3.1 | [token](https://basescan.org/token/0x7d7f2021762800014ad130cd9411f505f776d2cf), [launch tx](https://basescan.org/tx/0xc2ba67eaedffaf3e84c4ab1b8ee99e52075ee7a225b5164388aafd59c8c9621c) |
+| PAD | `0x5c06c5e5d249fc78638453fe97e247375932bf45` | 2026-12-17 04:27 | `0x0965482f44a8efdb00ef049c480e43958a1c66a6` | 11,449,843,454.74 | 11.3 | [token](https://basescan.org/token/0x5c06c5e5d249fc78638453fe97e247375932bf45), [launch tx](https://basescan.org/tx/0x6940bff40edc2633003934bcf21f316c7afb56dd104ea78d1c25ccc26f7dfed1) |
 
-Launches flagged in the last 24 hours: 0. Latest scan: launches checked: 0. Launches with a dev buy: 0. Launches flagged: 0.
+Launches flagged in the last 24 hours: 2. Latest scan: launches checked: 7. Launches with a dev buy: 6. Launches flagged: 2.
 
 ## Launch wallets flagged more than once (last 7 days)
 
 _No launch wallet was flagged more than once in the last 7 days._
 
-Based on the saved scan history, which covers about 48.0 of the last 168 hours. Launches outside the scanned blocks are not counted.
+Based on the saved scan history, which covers about 71.9 of the last 168 hours. Launches outside the scanned blocks are not counted.
 
 ## Coverage
 
-- Requested window: last 24 hours, blocks 71315427 to 71358626.
+- Requested window: last 24 hours, blocks 71436604 to 71479803.
 - This report merges 1 scan(s) that read logs in this window. Flagged launches are kept in `history/flagged.jsonl` (one line per token) and each scan's block range in `history/scans.jsonl`.
 - Full window covered by the merged scans.
 - Latest scan: full window served (base-rpc.publicnode.com).
