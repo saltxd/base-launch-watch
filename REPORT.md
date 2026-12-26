@@ -6,7 +6,7 @@
 
 New Clanker v4 launches on Base from the last 24 hours whose launch wallet sent out 90% or more of the tokens it received in the launch transaction within one hour (1,800 blocks) of launch. Newest first.
 
-Generated 2026-12-26 05:46 UTC at block 75368016.
+Generated 2026-12-26 14:52 UTC at block 75532013.
 
 _No launches in the checked window matched the rule._
 
@@ -16,11 +16,11 @@ Launches flagged in the last 24 hours: 0. Latest scan: launches checked: 0. Laun
 
 _No launch wallet was flagged more than once in the last 7 days._
 
-Based on the saved scan history, which covers about 72.0 of the last 168 hours. Launches outside the scanned blocks are not counted.
+Based on the saved scan history, which covers about 48.0 of the last 168 hours. Launches outside the scanned blocks are not counted.
 
 ## Coverage
 
-- Requested window: last 24 hours, blocks 75324817 to 75368016.
+- Requested window: last 24 hours, blocks 75488814 to 75532013.
 - This report merges 1 scan(s) that read logs in this window. Flagged launches are kept in `history/flagged.jsonl` (one line per token) and each scan's block range in `history/scans.jsonl`.
 - Full window covered by the merged scans.
 - Latest scan: full window served (base-rpc.publicnode.com).
